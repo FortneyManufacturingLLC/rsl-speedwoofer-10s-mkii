@@ -1,0 +1,616 @@
+{
+  "schema": "fortney.hardware-viewer/v1",
+  "page": {
+    "title": "RSL Speedwoofer 10S MKII - Interactive Reference | FortneyMFG",
+    "eyebrow": [
+      "Open reference",
+      "build123d",
+      "CERN-OHL-S-2.0"
+    ],
+    "kicker": "RSL SPEAKERS / SPEEDWOOFER 10S MKII",
+    "heading_html": "RSL Speedwoofer <span>10S MKII</span>",
+    "lead_html": "Open reference model of the <strong>RSL Speedwoofer 10S MKII</strong> rear-vented subwoofer in Python/build123d. RSL's published 381 &times; 400.05 &times; 393.7 mm cabinet (15 &times; 15-3/4 &times; 15-1/2 in with feet), 10 in cast-frame driver, 1 in baffle, 3/4 in MDF panels, rear slot port and XDR-400W amplifier (400 W RMS / 1020 W peak) drive the model. Switch <strong>Black / White</strong>, fit the <strong>grille</strong>, hide the rear panel to see the brace, and drag <strong>Explode</strong>. Overall depth is 441.45 mm with the grille off and 447.45 mm with it on &mdash; a planning reference, <strong>not for fabrication</strong>.",
+    "specs": [
+      {
+        "label": "Envelope",
+        "value": "381 &times; 400.05 &times; 393.7 mm"
+      },
+      {
+        "label": "Overall depth",
+        "value": "441.45 / 447.45 mm"
+      },
+      {
+        "label": "Driver / amp",
+        "value": "10 in &middot; 400 W RMS"
+      }
+    ],
+    "hints": [
+      "Drag to orbit",
+      "Scroll to zoom",
+      "Toggle layers in the sidebar",
+      "Fit the grille or slide Explode"
+    ],
+    "mark_html": "FortneyMFG <span class=\"sep\">/</span> RSL Speedwoofer 10S MKII",
+    "note_html": "<strong>Unofficial community reference</strong> &mdash; not affiliated with, sponsored by or endorsed by RSL Speakers (Rogersound Labs). The 381 &times; 400.05 &times; 393.7 mm envelope, 40.6 lb weight, 10 in driver, 400 W RMS / 1020 W peak amplifier, 40-200 Hz crossover, 22-200 Hz LFE response, 1 in baffle, 3/4 in MDF panels, rear-vented slot port and Black/White finishes are RSL's published numbers. Trim radii, driver profile, exact control and print placement and the internal brace are this repository's reconstruction from RSL's product page, owner's manual and product photography &mdash; verify before building around it. Envelopes and the 5 in rear wall-clearance zone live in <code>rsl_10s_mkii.fit</code>; see <code>docs/PRODUCT_RESEARCH.md</code>.",
+    "count_noun": "bodies visible",
+    "stage_badge": "RSL Speedwoofer 10S MKII / build123d / open reference"
+  },
+  "controls": [
+    {
+      "id": "finish",
+      "type": "select",
+      "label": "Finish",
+      "section": "Finish",
+      "wide": true,
+      "default": "black",
+      "options": [
+        {
+          "value": "black",
+          "label": "Black - black grille",
+          "code": "BLK"
+        },
+        {
+          "value": "white",
+          "label": "White - heather gray grille",
+          "code": "WHT"
+        }
+      ]
+    },
+    {
+      "id": "show_cabinet",
+      "type": "checkbox",
+      "label": "Cabinet - 3/4 in MDF wraparound shell (side/top/bottom)",
+      "section": "Enclosure",
+      "default": true
+    },
+    {
+      "id": "show_rear_panel",
+      "type": "checkbox",
+      "label": "Rear panel - 3/4 in MDF with slot port and amp pocket",
+      "section": "Enclosure",
+      "default": true
+    },
+    {
+      "id": "show_brace",
+      "type": "checkbox",
+      "label": "Internal cross-brace (visible with rear panel hidden)",
+      "section": "Enclosure",
+      "default": true
+    },
+    {
+      "id": "show_front_baffle",
+      "type": "checkbox",
+      "label": "1 in laminated MDF baffle + 4 black corner plugs",
+      "section": "Front baffle",
+      "default": true
+    },
+    {
+      "id": "show_plinth",
+      "type": "checkbox",
+      "label": "High-gloss lower plinth with curved upper lip",
+      "section": "Front baffle",
+      "default": true
+    },
+    {
+      "id": "show_front_logo",
+      "type": "checkbox",
+      "label": "Raised RSL icon + italic Speedwoofer wordmark",
+      "section": "Front baffle",
+      "default": true
+    },
+    {
+      "id": "show_feet",
+      "type": "checkbox",
+      "label": "4 rubber isolator feet (22 mm)",
+      "section": "Front baffle",
+      "default": true
+    },
+    {
+      "id": "show_woofer",
+      "type": "checkbox",
+      "label": "10 in cast-frame driver: flange, surround, cone, dust cap, screws, badge",
+      "section": "Woofer",
+      "default": true
+    },
+    {
+      "id": "show_grille",
+      "type": "checkbox",
+      "label": "Removable full-baffle cloth grille (30 mm deep)",
+      "section": "Grille",
+      "default": false
+    },
+    {
+      "id": "show_port",
+      "type": "checkbox",
+      "label": "Rear-vented Compression Guide slot-port duct (300 x 24 mm mouth)",
+      "section": "Rear panel",
+      "default": true
+    },
+    {
+      "id": "show_amplifier",
+      "type": "checkbox",
+      "label": "XDR-400W amplifier plate + knobs, binding posts, RCA jacks, switches, print",
+      "section": "Rear panel",
+      "default": true
+    },
+    {
+      "id": "show_rear_label",
+      "type": "checkbox",
+      "label": "Rear 10SMK2 product label with barcode and part number",
+      "section": "Rear panel",
+      "default": true
+    }
+  ],
+  "layers": [
+    {
+      "id": "cabinet_black",
+      "glb": "models/rsl-10s-mkii-black.glb",
+      "node": "cabinet",
+      "when": {
+        "finish": "black",
+        "show_cabinet": true
+      },
+      "explode": 0.0
+    },
+    {
+      "id": "rear_panel_black",
+      "glb": "models/rsl-10s-mkii-black.glb",
+      "node": "rear_panel",
+      "when": {
+        "finish": "black",
+        "show_rear_panel": true
+      },
+      "explode": 0.45
+    },
+    {
+      "id": "brace_black",
+      "glb": "models/rsl-10s-mkii-black.glb",
+      "node": "brace",
+      "when": {
+        "finish": "black",
+        "show_brace": true
+      },
+      "explode": 0.12
+    },
+    {
+      "id": "front_baffle_black",
+      "glb": "models/rsl-10s-mkii-black.glb",
+      "node": "front_baffle",
+      "when": {
+        "finish": "black",
+        "show_front_baffle": true
+      },
+      "explode": 0.12
+    },
+    {
+      "id": "plinth_black",
+      "glb": "models/rsl-10s-mkii-black.glb",
+      "node": "plinth",
+      "when": {
+        "finish": "black",
+        "show_plinth": true
+      },
+      "explode": 0.1
+    },
+    {
+      "id": "front_logo_black",
+      "glb": "models/rsl-10s-mkii-black.glb",
+      "node": "front_logo",
+      "when": {
+        "finish": "black",
+        "show_front_logo": true
+      },
+      "explode": 0.18
+    },
+    {
+      "id": "feet_black",
+      "glb": "models/rsl-10s-mkii-black.glb",
+      "node": "feet",
+      "when": {
+        "finish": "black",
+        "show_feet": true
+      },
+      "explode": 0.06
+    },
+    {
+      "id": "woofer_black",
+      "glb": "models/rsl-10s-mkii-black.glb",
+      "node": "woofer",
+      "when": {
+        "finish": "black",
+        "show_woofer": true
+      },
+      "explode": 0.38
+    },
+    {
+      "id": "grille_black",
+      "glb": "models/rsl-10s-mkii-black.glb",
+      "node": "grille",
+      "when": {
+        "finish": "black",
+        "show_grille": true
+      },
+      "explode": 0.9
+    },
+    {
+      "id": "port_black",
+      "glb": "models/rsl-10s-mkii-black.glb",
+      "node": "port",
+      "when": {
+        "finish": "black",
+        "show_port": true
+      },
+      "explode": 0.32
+    },
+    {
+      "id": "amplifier_black",
+      "glb": "models/rsl-10s-mkii-black.glb",
+      "node": "amplifier",
+      "when": {
+        "finish": "black",
+        "show_amplifier": true
+      },
+      "explode": 0.58
+    },
+    {
+      "id": "rear_label_black",
+      "glb": "models/rsl-10s-mkii-black.glb",
+      "node": "rear_label",
+      "when": {
+        "finish": "black",
+        "show_rear_label": true
+      },
+      "explode": 0.52
+    },
+    {
+      "id": "cabinet_white",
+      "glb": "models/rsl-10s-mkii-white.glb",
+      "node": "cabinet",
+      "when": {
+        "finish": "white",
+        "show_cabinet": true
+      },
+      "explode": 0.0
+    },
+    {
+      "id": "rear_panel_white",
+      "glb": "models/rsl-10s-mkii-white.glb",
+      "node": "rear_panel",
+      "when": {
+        "finish": "white",
+        "show_rear_panel": true
+      },
+      "explode": 0.45
+    },
+    {
+      "id": "brace_white",
+      "glb": "models/rsl-10s-mkii-white.glb",
+      "node": "brace",
+      "when": {
+        "finish": "white",
+        "show_brace": true
+      },
+      "explode": 0.12
+    },
+    {
+      "id": "front_baffle_white",
+      "glb": "models/rsl-10s-mkii-white.glb",
+      "node": "front_baffle",
+      "when": {
+        "finish": "white",
+        "show_front_baffle": true
+      },
+      "explode": 0.12
+    },
+    {
+      "id": "plinth_white",
+      "glb": "models/rsl-10s-mkii-white.glb",
+      "node": "plinth",
+      "when": {
+        "finish": "white",
+        "show_plinth": true
+      },
+      "explode": 0.1
+    },
+    {
+      "id": "front_logo_white",
+      "glb": "models/rsl-10s-mkii-white.glb",
+      "node": "front_logo",
+      "when": {
+        "finish": "white",
+        "show_front_logo": true
+      },
+      "explode": 0.18
+    },
+    {
+      "id": "feet_white",
+      "glb": "models/rsl-10s-mkii-white.glb",
+      "node": "feet",
+      "when": {
+        "finish": "white",
+        "show_feet": true
+      },
+      "explode": 0.06
+    },
+    {
+      "id": "woofer_white",
+      "glb": "models/rsl-10s-mkii-white.glb",
+      "node": "woofer",
+      "when": {
+        "finish": "white",
+        "show_woofer": true
+      },
+      "explode": 0.38
+    },
+    {
+      "id": "grille_white",
+      "glb": "models/rsl-10s-mkii-white.glb",
+      "node": "grille",
+      "when": {
+        "finish": "white",
+        "show_grille": true
+      },
+      "explode": 0.9
+    },
+    {
+      "id": "port_white",
+      "glb": "models/rsl-10s-mkii-white.glb",
+      "node": "port",
+      "when": {
+        "finish": "white",
+        "show_port": true
+      },
+      "explode": 0.32
+    },
+    {
+      "id": "amplifier_white",
+      "glb": "models/rsl-10s-mkii-white.glb",
+      "node": "amplifier",
+      "when": {
+        "finish": "white",
+        "show_amplifier": true
+      },
+      "explode": 0.58
+    },
+    {
+      "id": "rear_label_white",
+      "glb": "models/rsl-10s-mkii-white.glb",
+      "node": "rear_label",
+      "when": {
+        "finish": "white",
+        "show_rear_label": true
+      },
+      "explode": 0.52
+    }
+  ],
+  "presets": [
+    {
+      "id": "rsl-10s-mkii-black",
+      "label": "Black - grille off",
+      "description": "Black cabinet and plinth, driver visible: overall 381 x 400.05 x 393.7 mm cabinet; driver surround and rear binding posts extend the overall depth to 441.45 mm.",
+      "view": "iso",
+      "controls": {
+        "finish": "black",
+        "show_cabinet": true,
+        "show_rear_panel": true,
+        "show_brace": true,
+        "show_front_baffle": true,
+        "show_plinth": true,
+        "show_front_logo": true,
+        "show_feet": true,
+        "show_woofer": true,
+        "show_grille": false,
+        "show_port": true,
+        "show_amplifier": true,
+        "show_rear_label": true
+      }
+    },
+    {
+      "id": "rsl-10s-mkii-white",
+      "label": "White - grille off",
+      "description": "White cabinet and piano-white plinth, heather gray grille shown in the grille preset.",
+      "view": "iso",
+      "controls": {
+        "finish": "white",
+        "show_cabinet": true,
+        "show_rear_panel": true,
+        "show_brace": true,
+        "show_front_baffle": true,
+        "show_plinth": true,
+        "show_front_logo": true,
+        "show_feet": true,
+        "show_woofer": true,
+        "show_grille": false,
+        "show_port": true,
+        "show_amplifier": true,
+        "show_rear_label": true
+      }
+    },
+    {
+      "id": "rsl-10s-mkii-grille-black",
+      "label": "Black - grille on",
+      "description": "Black cloth grille fitted; the full-baffle grille adds 30 mm at the front (447.45 mm overall depth).",
+      "view": "iso",
+      "controls": {
+        "finish": "black",
+        "show_cabinet": true,
+        "show_rear_panel": true,
+        "show_brace": true,
+        "show_front_baffle": true,
+        "show_plinth": true,
+        "show_front_logo": true,
+        "show_feet": true,
+        "show_woofer": true,
+        "show_grille": true,
+        "show_port": true,
+        "show_amplifier": true,
+        "show_rear_label": true
+      }
+    },
+    {
+      "id": "rsl-10s-mkii-grille-white",
+      "label": "White - grille on",
+      "description": "White cabinet with the standard heather gray cloth grille fitted.",
+      "view": "iso",
+      "controls": {
+        "finish": "white",
+        "show_cabinet": true,
+        "show_rear_panel": true,
+        "show_brace": true,
+        "show_front_baffle": true,
+        "show_plinth": true,
+        "show_front_logo": true,
+        "show_feet": true,
+        "show_woofer": true,
+        "show_grille": true,
+        "show_port": true,
+        "show_amplifier": true,
+        "show_rear_label": true
+      }
+    },
+    {
+      "id": "rsl-10s-mkii-rear",
+      "label": "Rear - amp + slot port",
+      "description": "Rear three-quarter view: 242 x 188 mm amplifier plate, knobs, binding posts, RCA jacks, IEC inlet, 10SMK2 label and the 300 x 24 mm slot port.",
+      "view": "rear",
+      "controls": {
+        "finish": "black",
+        "show_cabinet": true,
+        "show_rear_panel": true,
+        "show_brace": true,
+        "show_front_baffle": true,
+        "show_plinth": true,
+        "show_front_logo": true,
+        "show_feet": true,
+        "show_woofer": true,
+        "show_grille": false,
+        "show_port": true,
+        "show_amplifier": true,
+        "show_rear_label": true
+      }
+    },
+    {
+      "id": "rsl-10s-mkii-front",
+      "label": "Front - 10 in woofer",
+      "description": "Straight-on front view of the 10 in driver, 1 in baffle, gloss plinth and Speedwoofer wordmark.",
+      "view": "front",
+      "controls": {
+        "finish": "black",
+        "show_cabinet": true,
+        "show_rear_panel": true,
+        "show_brace": true,
+        "show_front_baffle": true,
+        "show_plinth": true,
+        "show_front_logo": true,
+        "show_feet": true,
+        "show_woofer": true,
+        "show_grille": false,
+        "show_port": true,
+        "show_amplifier": true,
+        "show_rear_label": true
+      }
+    },
+    {
+      "id": "rsl-10s-mkii-open-back",
+      "label": "Open back - brace + cavity",
+      "description": "Rear panel, port, amplifier and label hidden: wraparound MDF cabinet, internal cross-brace, driver basket and motor are visible.",
+      "view": "rear",
+      "controls": {
+        "finish": "black",
+        "show_cabinet": true,
+        "show_rear_panel": false,
+        "show_brace": true,
+        "show_front_baffle": true,
+        "show_plinth": true,
+        "show_front_logo": true,
+        "show_feet": true,
+        "show_woofer": true,
+        "show_grille": false,
+        "show_port": false,
+        "show_amplifier": false,
+        "show_rear_label": false
+      }
+    },
+    {
+      "id": "rsl-10s-mkii-woofer",
+      "label": "Woofer only",
+      "description": "10 in cast-frame driver assembly alone: flange, 8 screws, surround, cone, dust cap, badge and motor.",
+      "view": "front",
+      "controls": {
+        "finish": "black",
+        "show_cabinet": false,
+        "show_rear_panel": false,
+        "show_brace": false,
+        "show_front_baffle": false,
+        "show_plinth": false,
+        "show_front_logo": false,
+        "show_feet": false,
+        "show_woofer": true,
+        "show_grille": false,
+        "show_port": false,
+        "show_amplifier": false,
+        "show_rear_label": false
+      }
+    },
+    {
+      "id": "rsl-10s-mkii-amplifier",
+      "label": "XDR-400W amplifier only",
+      "description": "Amplifier plate and every control and printed legend, isolated from the cabinet.",
+      "view": "rear",
+      "controls": {
+        "finish": "black",
+        "show_cabinet": false,
+        "show_rear_panel": false,
+        "show_brace": false,
+        "show_front_baffle": false,
+        "show_plinth": false,
+        "show_front_logo": false,
+        "show_feet": false,
+        "show_woofer": false,
+        "show_grille": false,
+        "show_port": false,
+        "show_amplifier": true,
+        "show_rear_label": false
+      }
+    }
+  ],
+  "explode": {
+    "enabled": true,
+    "max_mm": 650,
+    "label": "Explode"
+  },
+  "camera": {
+    "fov": 30,
+    "default_view": "iso",
+    "views": {
+      "rear": {
+        "label": "Rear (amplifier + port)",
+        "theta": 2.72,
+        "phi": 0.26,
+        "zoom": 1.0
+      },
+      "front": {
+        "label": "Front (driver)",
+        "theta": 0.0,
+        "phi": 0.15,
+        "zoom": 1.0
+      }
+    },
+    "view_order": [
+      "iso",
+      "front",
+      "rear",
+      "side",
+      "top"
+    ],
+    "auto_fit_controls": true,
+    "zoom_min_m": 0.05,
+    "zoom_max_m": 8.0
+  },
+  "build": {
+    "outputs": [
+      "docs/index.html",
+      "exports/rsl-10s-mkii-viewer.html"
+    ]
+  }
+}

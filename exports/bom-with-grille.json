@@ -1,0 +1,272 @@
+[
+  {
+    "group": "amplifier",
+    "name": "Black speaker-level binding post body (2x)",
+    "part_key": "amp-binding-black",
+    "qty": 2
+  },
+  {
+    "group": "amplifier",
+    "name": "Binding post gold collar and centre contact (4x)",
+    "part_key": "amp-binding-gold",
+    "qty": 4
+  },
+  {
+    "group": "amplifier",
+    "name": "Red speaker-level binding post body (2x)",
+    "part_key": "amp-binding-red",
+    "qty": 2
+  },
+  {
+    "group": "amplifier",
+    "name": "Wireless pairing button + bezel",
+    "part_key": "amp-button",
+    "qty": 1
+  },
+  {
+    "group": "amplifier",
+    "name": "Red fuse drawer, 115/230 V selector",
+    "part_key": "amp-fuse-drawer",
+    "qty": 1
+  },
+  {
+    "group": "amplifier",
+    "name": "Fuse strip retaining screw",
+    "part_key": "amp-fuse-screw",
+    "qty": 2
+  },
+  {
+    "group": "amplifier",
+    "name": "Input-voltage / fuse strip",
+    "part_key": "amp-fuse-strip",
+    "qty": 1
+  },
+  {
+    "group": "amplifier",
+    "name": "Knurled chassis ground thumbscrew",
+    "part_key": "amp-ground-screw",
+    "qty": 1
+  },
+  {
+    "group": "amplifier",
+    "name": "IEC C14 AC power inlet, octagonal flange",
+    "part_key": "amp-inlet",
+    "qty": 1
+  },
+  {
+    "group": "amplifier",
+    "name": "IEC C14 pin set (3 pins)",
+    "part_key": "amp-inlet-pin",
+    "qty": 1
+  },
+  {
+    "group": "amplifier",
+    "name": "Amplifier control knob: volume / crossover / phase (3x)",
+    "part_key": "amp-knob",
+    "qty": 3
+  },
+  {
+    "group": "amplifier",
+    "name": "White knob indicator line (3x)",
+    "part_key": "amp-knob-mark",
+    "qty": 1
+  },
+  {
+    "group": "amplifier",
+    "name": "Power LED bezel + lens",
+    "part_key": "amp-led",
+    "qty": 1
+  },
+  {
+    "group": "amplifier",
+    "name": "LFE / Music mode slide switch (LFE MODE SELECT)",
+    "part_key": "amp-lfe-switch",
+    "qty": 1
+  },
+  {
+    "group": "amplifier",
+    "name": "XDR-400W amplifier plate, 242 x 188 mm, recessed 2.2 mm",
+    "part_key": "amp-plate",
+    "qty": 1
+  },
+  {
+    "group": "amplifier",
+    "name": "AC rocker power switch + bezel",
+    "part_key": "amp-power-switch",
+    "qty": 1
+  },
+  {
+    "group": "amplifier",
+    "name": "White ON indicator dot on the rocker",
+    "part_key": "amp-power-switch-dot",
+    "qty": 1
+  },
+  {
+    "group": "amplifier",
+    "name": "White amplifier-panel print: wordmark and control legends",
+    "part_key": "amp-print",
+    "qty": 17
+  },
+  {
+    "group": "amplifier",
+    "name": "RCA jack gold barrel + centre pin (4x)",
+    "part_key": "amp-rca-gold",
+    "qty": 4
+  },
+  {
+    "group": "amplifier",
+    "name": "Red RCA jack collar + dielectric (LINE IN R, LINE OUT R)",
+    "part_key": "amp-rca-red",
+    "qty": 2
+  },
+  {
+    "group": "amplifier",
+    "name": "White RCA jack collar + dielectric (LFE IN, LINE OUT L)",
+    "part_key": "amp-rca-white",
+    "qty": 2
+  },
+  {
+    "group": "amplifier",
+    "name": "Amplifier plate perimeter screw (10x)",
+    "part_key": "amp-screw",
+    "qty": 10
+  },
+  {
+    "group": "amplifier",
+    "name": "Auto-power toggle switch base + nut",
+    "part_key": "amp-toggle-base",
+    "qty": 1
+  },
+  {
+    "group": "amplifier",
+    "name": "Auto-power toggle switch lever",
+    "part_key": "amp-toggle-lever",
+    "qty": 1
+  },
+  {
+    "group": "front_baffle",
+    "name": "Front-baffle corner screw cap (black plastic)",
+    "part_key": "baffle-plug",
+    "qty": 4
+  },
+  {
+    "group": "cabinet",
+    "name": "10S MKII cabinet shell: 3/4 in MDF wraparound (side/top/bottom), hollow",
+    "part_key": "cabinet-shell",
+    "qty": 1
+  },
+  {
+    "group": "woofer",
+    "name": "RSL badge plate on the driver flange, 6 o'clock",
+    "part_key": "driver-badge",
+    "qty": 1
+  },
+  {
+    "group": "woofer",
+    "name": "Raised RSL lettering on the driver badge",
+    "part_key": "driver-badge-mark",
+    "qty": 1
+  },
+  {
+    "group": "woofer",
+    "name": "10 in cast-frame woofer: basket tube",
+    "part_key": "driver-basket",
+    "qty": 1
+  },
+  {
+    "group": "woofer",
+    "name": "10 in woofer cone (182 mm OD, 14.5 mm deep)",
+    "part_key": "driver-cone",
+    "qty": 1
+  },
+  {
+    "group": "woofer",
+    "name": "10 in woofer convex dust cap (106 mm base)",
+    "part_key": "driver-dustcap",
+    "qty": 1
+  },
+  {
+    "group": "woofer",
+    "name": "10 in cast-frame woofer: mounting flange ring, 262 mm OD",
+    "part_key": "driver-frame",
+    "qty": 1
+  },
+  {
+    "group": "woofer",
+    "name": "10 in woofer motor: double magnet + front/rear plates",
+    "part_key": "driver-motor",
+    "qty": 1
+  },
+  {
+    "group": "woofer",
+    "name": "Driver mounting screw (8x on 247 mm bolt circle)",
+    "part_key": "driver-screw",
+    "qty": 8
+  },
+  {
+    "group": "woofer",
+    "name": "10 in woofer half-roll rubber surround (227 mm OD)",
+    "part_key": "driver-surround",
+    "qty": 1
+  },
+  {
+    "group": "feet",
+    "name": "Rubber isolator foot, 48 mm dia x 22 mm",
+    "part_key": "foot",
+    "qty": 4
+  },
+  {
+    "group": "front_baffle",
+    "name": "10S MKII front baffle: 1 in laminated MDF, driver cut-out",
+    "part_key": "front-baffle",
+    "qty": 1
+  },
+  {
+    "group": "front_logo",
+    "name": "Raised RSL icon + italic 'Speedwoofer' wordmark",
+    "part_key": "front-wordmark",
+    "qty": 1
+  },
+  {
+    "group": "grille",
+    "name": "Removable full-baffle cloth grille, 30 mm deep hollow shell",
+    "part_key": "grille",
+    "qty": 1
+  },
+  {
+    "group": "brace",
+    "name": "Integrated MDF cross-brace (two lightening windows)",
+    "part_key": "internal-brace",
+    "qty": 1
+  },
+  {
+    "group": "rear_label",
+    "name": "Rear product label print: title, fine print, barcode and part number",
+    "part_key": "label-ink",
+    "qty": 1
+  },
+  {
+    "group": "rear_label",
+    "name": "Rear product label: '10SMK2' paper label",
+    "part_key": "label-paper",
+    "qty": 1
+  },
+  {
+    "group": "plinth",
+    "name": "High-gloss lower front plinth with curved upper lip",
+    "part_key": "plinth",
+    "qty": 1
+  },
+  {
+    "group": "port",
+    "name": "Rear-vented Compression Guide slot-port duct (300 x 24 mm mouth)",
+    "part_key": "port-duct",
+    "qty": 1
+  },
+  {
+    "group": "rear_panel",
+    "name": "10S MKII rear panel: 3/4 in MDF, slot port and amp pocket",
+    "part_key": "rear-panel",
+    "qty": 1
+  }
+]

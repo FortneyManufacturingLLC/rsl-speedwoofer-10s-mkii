@@ -1,0 +1,46 @@
+<!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
+RSL Speedwoofer 10S MKII — Open Reference CAD
+Copyright (c) 2026 Fortney Manufacturing LLC
+
+This repository is an unofficial community reference model of the RSL
+Speedwoofer 10S MKII powered subwoofer. It is not affiliated with, sponsored
+by or endorsed by RSL Speakers (Rogersound Labs, LLC).
+
+Original work in this repository (build123d reconstruction, parametric
+cabinet/driver/grille/amplifier geometry, envelope and fit-check logic, STEP
+exports, viewer assets and documentation) is Copyright (c) 2026 Fortney
+Manufacturing LLC and is licensed as described in README.md and the files in
+LICENSES/. The underlying RSL Speedwoofer product design and its trademarks
+are not owned by Fortney Manufacturing LLC. No alternative commercial license
+is currently offered (see COMMERCIAL_LICENSING.md).
+
+This repository is the Speedwoofer 10S MKII reference model only. Any larger
+listening-room, rack or cabinetry project designed around it is separate work
+and is not part of this repository.
+
+First-party material (owned or controlled by Fortney Manufacturing LLC):
+  - CAD reconstruction, envelopes, clearance zones and outputs — exports/
+    (STEP, metrics, BOM, fit reports, viewer HTML), the viewer GLB assets
+    (models/), the geometry source (src/rsl_10s_mkii/params.py, geom.py,
+    font.py, body.py, fit.py, model.py) and research notes
+    (docs/PRODUCT_RESEARCH.md):
+        CERN-OHL-S-2.0  (LICENSE, LICENSES/CERN-OHL-S-2.0.txt)
+  - Viewer manifest and viewer tooling (viewer.json, tools/):
+        GPL-3.0-only    (LICENSES/GPL-3.0-only.txt)
+  - Python software — src/rsl_10s_mkii/export.py and other scripts, tests/
+    and workflows:
+        GPL-3.0-only    (LICENSES/GPL-3.0-only.txt)
+  - Documentation — README.md, this file, docs/PRODUCT_RESEARCH.md and the
+    other policy documents, rendered preview images:
+        CC-BY-SA-4.0    (LICENSES/CC-BY-SA-4.0.txt)
+  - Names, logos and brand assets:
+        All rights reserved (TRADEMARKS.md)
+
+Trademarks: RSL, Speedwoofer, Speedwoofer 10S MKII, Compression Guide and
+XDR are names/marks of RSL Speakers (Rogersound Labs, LLC) or their respective
+owner. They are used only to identify the hardware this project documents. No
+trademark rights are granted by this repository.
+
+Third-party tools and dependencies (fortney-cad, build123d, OCP/OpenCascade,
+numpy, pygltflib, pytest and others) are consumed as tools and are not bundled
+or relicensed here. See THIRD_PARTY_NOTICES.md.

@@ -1,0 +1,141 @@
+{
+  "envelopes": {
+    "amp_controls": {
+      "max": [
+        311.5,
+        417.45,
+        300.0
+      ],
+      "min": [
+        69.5,
+        397.85,
+        112.0
+      ]
+    },
+    "cabinet_body": {
+      "max": [
+        381.0,
+        400.05,
+        393.7
+      ],
+      "min": [
+        0.0,
+        0.0,
+        22.0
+      ]
+    },
+    "driver": {
+      "access_front_plane_y_mm": -24.0,
+      "bbox": {
+        "max": [
+          321.5,
+          0.0,
+          338.0
+        ],
+        "min": [
+          59.5,
+          -24.0,
+          76.0
+        ]
+      },
+      "center_xz_mm": [
+        190.5,
+        207.0
+      ],
+      "flange_od_mm": 262.0
+    },
+    "grille": {
+      "max": [
+        376.5,
+        0.0,
+        389.2
+      ],
+      "min": [
+        4.5,
+        -30.0,
+        61.384
+      ]
+    },
+    "overall_no_grille": {
+      "max": [
+        381.0,
+        417.45,
+        393.7
+      ],
+      "min": [
+        0.0,
+        -24.0,
+        0.0
+      ]
+    },
+    "overall_with_grille": {
+      "max": [
+        381.0,
+        417.45,
+        393.7
+      ],
+      "min": [
+        0.0,
+        -30.0,
+        0.0
+      ]
+    },
+    "port_duct": {
+      "max": [
+        350.5,
+        381.0,
+        81.05
+      ],
+      "min": [
+        30.5,
+        291.0,
+        41.05
+      ]
+    },
+    "port_opening": {
+      "max": [
+        340.5,
+        400.05,
+        65.05
+      ],
+      "min": [
+        40.5,
+        381.0,
+        41.05
+      ]
+    },
+    "published_envelope": {
+      "max": [
+        381.0,
+        400.05,
+        393.7
+      ],
+      "min": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "rear_wall_clearance": {
+      "max": [
+        381.0,
+        527.05,
+        393.7
+      ],
+      "min": [
+        0.0,
+        400.05,
+        0.0
+      ]
+    }
+  },
+  "frame": "+X right seen from front, +Y rearward, +Z up from floor; mm",
+  "notes": [
+    "Published 381 x 400.05 x 393.7 mm envelope is the cabinet with feet, grille off, measured from the baffle plane.",
+    "Driver surround protrudes 24 mm ahead of the baffle plane; the controls protrude 17.4 mm behind the rear panel.",
+    "Removable grille adds 30 mm at the front and covers the baffle down to the curved plinth lip.",
+    "RSL recommends 4-5 in (102-127 mm) behind the rear panel for the rear slot port; the zone uses 5 in."
+  ],
+  "product": "rsl-speedwoofer-10s-mkii",
+  "rear_wall_clearance_mm": 127.0
+}
